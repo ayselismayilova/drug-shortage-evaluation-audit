@@ -1,0 +1,31 @@
+FAMHP random CV with dates (old protocol)
+  struct                                         AUC 0.924+-0.002 PR 0.438
+  struct+text tfidf                              AUC 0.947+-0.001 PR 0.556
+  struct+text count                              AUC 0.954+-0.001 PR 0.600
+FAMHP grouped CV, no dates, with_reason
+  struct                                         AUC 0.551+-0.017 PR 0.077
+  text only (count)                              AUC 0.868+-0.002 PR 0.334
+  struct+text (tfidf)                            AUC 0.853+-0.002 PR 0.314
+  struct+text (count)                            AUC 0.868+-0.003 PR 0.329
+  struct+text (tfidf) - struct: AUC +0.307 [+0.272,+0.347] PR +0.251 [+0.207,+0.295]
+  struct+text (count) - struct: AUC +0.320 [+0.284,+0.356] PR +0.258 [+0.211,+0.304]
+  struct+text (tfidf) - struct+text (count): AUC -0.012 [-0.020,-0.005] PR -0.006 [-0.027,+0.014]
+FAMHP grouped CV, no dates, static
+  struct                                         AUC 0.551+-0.017 PR 0.077
+  text only (count)                              AUC 0.715+-0.005 PR 0.157
+  struct+text (tfidf)                            AUC 0.686+-0.009 PR 0.149
+  struct+text (count)                            AUC 0.715+-0.005 PR 0.165
+  struct+text (tfidf) - struct: AUC +0.151 [+0.115,+0.191] PR +0.081 [+0.053,+0.110]
+  struct+text (count) - struct: AUC +0.176 [+0.136,+0.219] PR +0.095 [+0.064,+0.131]
+  struct+text (tfidf) - struct+text (count): AUC -0.024 [-0.041,-0.006] PR -0.014 [-0.032,+0.003]
+FAMHP field ablation (count, ATC struct, grouped)
+  struct only                                    AUC 0.551+-0.017 PR 0.077
+  + name only                                    AUC 0.671+-0.010 PR 0.155
+  + company only                                 AUC 0.718+-0.004 PR 0.166
+  + substance only                               AUC 0.597+-0.015 PR 0.093
+  + atc name only                                AUC 0.591+-0.010 PR 0.095
+  + reason only                                  AUC 0.849+-0.003 PR 0.234
+  static all                                     AUC 0.715+-0.005 PR 0.165
+  static minus company                           AUC 0.677+-0.004 PR 0.158
+  static minus name                              AUC 0.721+-0.006 PR 0.162
+  all incl. reason                               AUC 0.868+-0.003 PR 0.329

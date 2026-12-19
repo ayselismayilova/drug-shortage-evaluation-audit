@@ -1,0 +1,32 @@
+  no update_type: struct+text              time-split AUC [0.734 0.8   0.811 0.772] mean 0.779 | grouped CV 0.704+-0.009
+  no update_type: struct+text+history      time-split AUC [0.722 0.715 0.824 0.849] mean 0.778 | grouped CV 0.709+-0.012
+  no update_type: struct+history           time-split AUC [0.695 0.74  0.712 0.82 ] mean 0.742 | grouped CV 0.690+-0.010
+  history only                             time-split AUC [0.576 0.569 0.608 0.701] mean 0.614 | grouped CV 0.557+-0.018
+  with update_type: struct+text            time-split AUC [0.746 0.882 0.884 0.873] mean 0.846 | grouped CV 0.829+-0.009
+  with update_type: struct+text+history    time-split AUC [0.787 0.834 0.864 0.899] mean 0.846 | grouped CV 0.838+-0.009
+FDA SHAP (struct+text, no update_type, grouped folds)
+brand        0.164
+category     0.154
+company      0.429
+struct       0.148
+substance    0.104
+company:usa                             0.543
+therapeutic_category_Psychiatry         0.349
+company:llc                             0.202
+product_type_HUMAN PRESCRIPTION DRUG    0.193
+company:pharmaceuticals                 0.186
+company:pfizer                          0.162
+brand:dextrose                          0.145
+substance:dimesylate                    0.124
+therapeutic_category_Anesthesia         0.109
+company:eugia                           0.094
+company:accord                          0.090
+route_ORAL                              0.077
+FDA calibration (unweighted XGB, struct+text, no update_type)
+  Brier 0.208 (base rate 0.309, constant-prediction Brier 0.213)
+                       p      y
+(0.00444, 0.0624]  0.026  0.137
+(0.0624, 0.166]    0.115  0.125
+(0.166, 0.322]     0.246  0.332
+(0.322, 0.538]     0.446  0.479
+(0.538, 0.982]     0.725  0.473

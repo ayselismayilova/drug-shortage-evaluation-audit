@@ -1,0 +1,1052 @@
+,0
+atc_level1_X,0.28048858
+company:viatris,0.10127257
+name:mbq,0.09176422
+name:globuli,0.08779742
+company:belgium,0.079629995
+name:mg,0.061478034
+name:10,0.05078125
+name:viatris,0.048698552
+company:sterop,0.047564887
+name:krka,0.045250528
+name:inj,0.044079833
+company:accord,0.04203477
+name:sandoz,0.040694326
+name:afgifte,0.03793759
+name:gas,0.036192924
+atc_level1_L,0.032963928
+name:ml,0.031159505
+company:cilag,0.028826252
+name:56,0.027652718
+atc_level1_A,0.027355703
+name:pi,0.0266993
+name:abacus,0.026157437
+name:filmomh,0.02613961
+company:sandoz,0.025300529
+atc_level2_L04,0.024449257
+atc_level2_N03,0.022920841
+name:retard,0.02051961
+company:ab,0.020477602
+atc_level2_N05,0.019242031
+atc_level2_N04,0.019106865
+name:150,0.019038137
+name:pdr,0.018482346
+name:21,0.018429426
+company:fresenius,0.016096622
+name:orodisp,0.015985679
+company:nv,0.015906038
+atc_level2_A10,0.015495643
+name:20,0.015473964
+company:europharm,0.015462187
+company:gedeon,0.015176274
+name:400,0.0150561975
+substance:extract,0.015017567
+substance:magnesium,0.014533853
+name:25,0.014388993
+atc_level2_N07,0.0140969725
+name:12,0.013912011
+name:amp,0.013577372
+name:eugia,0.0131719485
+name:100,0.0130851
+atc name:acid,0.013044846
+name:opl,0.012988895
+name:200,0.012407206
+company:orifarm,0.012382404
+substance:medoxomil,0.012225511
+substance:acetate,0.012046984
+atc_level1_J,0.011781337
+name:50,0.011525197
+company:registration,0.011203192
+name:inf,0.011139607
+company:novartis,0.011092194
+name:30,0.010649418
+company:gmbh,0.010609155
+company:international,0.010476295
+name:flac,0.01037295
+atc_level2_L01,0.010212044
+name:µg,0.010052175
+company:grunenthal,0.00998897
+name:60,0.009783121
+company:boehringer,0.009758393
+name:500,0.009679423
+substance:glucose,0.009503519
+name:caps,0.009500385
+atc_level2_S01,0.009296851
+name:pharma,0.0092024505
+name:120,0.008994381
+name:zachte,0.008815893
+atc_level1_N,0.008713801
+company:ireland,0.008674712
+name:000,0.008588114
+substance:sildenafil,0.008541206
+name:180,0.008421371
+substance:fumarate,0.008360357
+substance:lidocaine,0.008136564
+company:recordati,0.00777068
+company:healthcare,0.0076967473
+atc_level2_N01,0.0076249605
+company:deutschland,0.0075307777
+substance:dihydrate,0.0075298008
+name:28,0.0074831704
+atc_level2_P01,0.0074131377
+name:orifarm,0.0074129943
+atc_level2_N02,0.0073930314
+substance:perindopril,0.0072737075
+atc_level1_C,0.007111516
+name:spuit,0.007025821
+company:amgen,0.006810549
+substance:ethinylestradiol,0.0067572794
+name:250,0.0067391684
+name:verl,0.006698218
+atc_level1_R,0.00655524
+name:37,0.006554812
+atc_level2_B05,0.0065189274
+company:pharma,0.006459733
+name:mylan,0.0064230897
+name:98,0.006368469
+atc_level2_R05,0.0063261976
+name:sterop,0.0062463935
+substance:chloride,0.0062218653
+atc name:duloxetine,0.0061854655
+atc_level2_J01,0.006134169
+company:eli,0.006002024
+name:maagsapresist,0.0059852744
+company:takeda,0.0058749295
+substance:bisoprolol,0.0058481134
+company:servier,0.005838964
+name:22,0.005836671
+company:abbvie,0.0057979045
+name:doses,0.0056322087
+name:harde,0.005616421
+atc_level2_J05,0.0054198783
+company:octapharma,0.00536294
+name:75,0.005361626
+name:40,0.005317973
+company:europe,0.005242438
+substance:quetiapine,0.00514966
+substance:paracetamol,0.0051374477
+name:gran,0.0051075
+name:350,0.0050975857
+substance:hydrochloride,0.005077128
+company:merck,0.0050353846
+name:teva,0.0050248005
+atc_level2_A11,0.0049873716
+name:300,0.0049656075
+company:bristol,0.004941503
+atc_level2_V09,0.0049151294
+company:astellas,0.004909221
+atc_level2_C10,0.004750981
+name:160,0.0047400277
+company:kg,0.004711751
+company:bio,0.004698301
+company:celltrion,0.0046756994
+name:84,0.004512889
+atc_level2_C02,0.004485721
+atc name:combinations,0.0043970062
+company:ucb,0.004327497
+name:tabl,0.0042873817
+company:health,0.0042456402
+name:conc,0.004225622
+company:eugia,0.0041392758
+company:nordisk,0.0041260878
+name:90,0.0040913858
+name:spuitbus,0.0040768157
+substance:sodium,0.0039465316
+atc name:antigen,0.0038526733
+name:ud,0.0038405787
+substance:atorvastatin,0.0038086888
+atc_level2_C09,0.0037580042
+atc_level2_V08,0.0036094864
+company:laboratoires,0.0036034463
+company:organon,0.003599743
+atc_level2_A07,0.0035437173
+atc_level2_R07,0.003538413
+name:arter,0.003474611
+substance:alfa,0.0033186383
+atc name:ropivacaine,0.0033069556
+atc name:sodium,0.00321549
+name:solifenacine,0.003179322
+name:14,0.0031329086
+substance:etoricoxib,0.0030926438
+company:theramex,0.0030762705
+company:netherlands,0.0030607886
+atc_level1_G,0.0030240766
+name:pen,0.002982872
+name:sachet,0.0029801517
+atc_level2_H01,0.0028967753
+name:125,0.002889993
+company:daiichi,0.0028738345
+company:benelux,0.002850061
+substance:omeprazole,0.0028193262
+atc name:amisulpride,0.0028130403
+atc_level2_C07,0.0027638148
+name:susp,0.0027514696
+name:crème,0.002721981
+atc_level2_M01,0.0026578177
+atc_level2_A04,0.002652572
+atc_level2_C05,0.0026505461
+substance:carbonate,0.002639825
+name:epidur,0.0025755877
+company:lundbeck,0.002566674
+company:glaxosmithkline,0.0025507791
+substance:human,0.0024541407
+atc_level2_B03,0.0024159795
+atc_level1_H,0.0024133532
+atc_level2_B02,0.0023933281
+atc name:bromide,0.0023020792
+name:gel,0.0022822237
+name:168,0.002194045
+substance:valsartan,0.0021762266
+substance:azithromycin,0.0021564658
+substance:dihydrochloride,0.0020739797
+atc_level1_B,0.002063373
+name:cm²,0.0020620509
+company:guerbet,0.002059662
+substance:acid,0.0020407704
+atc_level2_B01,0.0020397953
+atc name:viii,0.0020179031
+name:kabi,0.0019583057
+substance:simvastatin,0.0019486032
+company:cheplapharm,0.0019453452
+name:kauwtabl,0.001942556
+atc_level1_V,0.0019241459
+substance:pantoprazole,0.0019233706
+name:13,0.00191665
+substance:metformin,0.0018624236
+company:ag,0.0018357179
+atc_level2_G04,0.0018317834
+name:lenalidomide,0.0018207693
+name:24,0.0017858953
+company:bv,0.0017803734
+substance:levonorgestrel,0.0017756516
+name:quetiapine,0.0017612026
+company:aurobindo,0.0017599005
+name:zalf,0.0017486218
+name:112,0.0017309577
+name:eenmalig,0.0017216528
+atc name:losartan,0.001714616
+atc_level2_M03,0.0016956669
+name:pleister,0.0016733481
+name:druppelfl,0.0016729839
+atc_level2_A16,0.001669731
+atc_level2_A02,0.0016689568
+atc name:quetiapine,0.0016588895
+substance:sulfate,0.0016395396
+name:m3,0.0016085049
+substance:adsorbed,0.0015956922
+substance:inactivated,0.0015858408
+substance:hydrochlorothiazide,0.001576723
+company:aspen,0.0015680094
+company:pharmaceuticals,0.0015317635
+substance:semaglutide,0.0015254648
+name:omh,0.0015252335
+atc name:rivaroxaban,0.0015025802
+name:ab,0.0014972098
+name:simvastatine,0.0014835985
+name:oplosm,0.0014727986
+name:18,0.0014660729
+company:baxter,0.0014580601
+company:teva,0.0014545178
+substance:cholecalciferol,0.0014453045
+atc name:99mtc,0.0014357889
+atc name:beta,0.001434556
+atc_level2_A01,0.0014345131
+company:industrie,0.0014253051
+name:35,0.0014105248
+substance:insulin,0.0014005508
+name:international,0.00139147
+company:ferring,0.0013377032
+name:emuls,0.0013373449
+substance:tenofovir,0.0013295914
+substance:calcium,0.001292208
+company:arzneimittel,0.0012829856
+name:paracetamol,0.0012650717
+atc_level2_R02,0.0012440974
+substance:paliperidone,0.001228656
+company:leo,0.001220329
+name:cut,0.0012188244
+atc name:ix,0.0012004282
+name:mirtazapine,0.0011987595
+company:laboratoire,0.0011866371
+company:generics,0.0011856753
+company:exeltis,0.0011756032
+name:1000,0.0011642112
+name:patr,0.0011577806
+substance:potassium,0.0011458677
+company:amdipharm,0.0011351646
+name:16,0.001130361
+company:company,0.001128857
+atc name:indapamide,0.0011160598
+company:neuraxpharm,0.0011062075
+atc_level2_G03,0.001100432
+name:accord,0.001095474
+substance:lenalidomide,0.0010824939
+atc_level2_A06,0.0010632899
+atc name:simvastatin,0.0010625774
+substance:arginine,0.0010612691
+substance:losartan,0.0010492112
+substance:oxycodone,0.0010450582
+substance:paclitaxel,0.0010336699
+name:tamsulosine,0.0010317941
+company:manufacturing,0.0010242765
+company:conforma,0.0010236662
+substance:ustekinumab,0.0010225114
+name:dafalgan,0.0010190221
+atc_level2_L03,0.0010135226
+name:600,0.0010106283
+substance:esomeprazole,0.0010009055
+atc name:midazolam,0.0010005939
+atc name:paracetamol,0.0009938698
+atc name:timolol,0.0009804666
+atc name:human,0.0009741251
+name:mmol,0.00096099335
+atc_level1_M,0.00095979235
+atc_level2_N06,0.00095465826
+atc name:irinotecan,0.0009481595
+substance:somatropin,0.00094258355
+substance:ibuprofen,0.0009373458
+substance:pomalidomide,0.00093088474
+atc_level2_M02,0.00093019305
+substance:solifenacin,0.000925999
+atc_level2_J02,0.00092425756
+substance:epinephrine,0.0009236067
+substance:furoate,0.0009179629
+substance:paroxetine,0.00090520433
+company:théa,0.000904046
+substance:venlafaxine,0.00090400525
+name:amlodipine,0.0009037681
+substance:sumatriptan,0.00089345936
+atc_level2_R03,0.0008919174
+substance:montelukast,0.000886459
+atc_level2_V03,0.00088614813
+atc_level2_M05,0.0008650465
+substance:tramadol,0.0008650249
+substance:drospirenone,0.0008545596
+name:geïntegr,0.0008525939
+name:42,0.000823898
+substance:dutasteride,0.000820737
+atc name:oxide,0.00081082864
+name:apixaban,0.0008085506
+substance:apixaban,0.0007940673
+substance:estradiol,0.00079349754
+name:iu,0.0007898647
+name:hcl,0.0007859416
+substance:tamsulosin,0.00078187074
+company:braun,0.00078051386
+name:dosis,0.0007781823
+substance:diclofenac,0.00077600376
+company:sanofi,0.00076843
+name:artic,0.0007676673
+atc_level2_D01,0.00074930117
+name:impexeco,0.0007470009
+name:perindopril,0.00073675136
+atc_level2_G02,0.00073438825
+substance:ramipril,0.0007272266
+substance:anhydrous,0.0007224813
+name:geregul,0.00072014413
+company:sciences,0.00071768946
+atc name:aciclovir,0.00070852984
+company:viiv,0.0006919276
+company:essential,0.000686217
+name:15,0.0006842904
+company:upsa,0.0006735945
+substance:risperidone,0.00067153585
+atc name:macrogol,0.00066486094
+atc name:clarithromycin,0.0006590945
+atc_level2_D10,0.0006535773
+name:thec,0.00064733287
+company:ipsen,0.0006449596
+name:bruistabl,0.00064269133
+substance:indapamide,0.0006403938
+name:disp,0.0006363394
+substance:oxide,0.0006330159
+company:almirall,0.00062062097
+name:olmesartan,0.0006203751
+atc_level2_C01,0.00061457895
+name:rosuvastatine,0.0006084798
+atc name:dutasteride,0.00060831296
+atc_level2_A03,0.0006033262
+name:voorgev,0.0005924846
+substance:amlodipine,0.00058924
+substance:diosmin,0.0005884659
+name:fresenius,0.000584017
+company:pfizer,0.0005753664
+substance:type,0.0005743974
+company:bioepis,0.0005495685
+atc_level2_D11,0.0005454015
+atc name:diosmin,0.00053755735
+atc_level2_D08,0.00053569354
+atc_level2_J06,0.00052649726
+substance:timolol,0.0005198631
+company:luxembourg,0.0005195885
+substance:disoproxil,0.00051394216
+company:laboratoria,0.00050788914
+name:rivaroxaban,0.0005009854
+substance:fluticasone,0.00049708213
+name:omeprazol,0.0004946145
+substance:escitalopram,0.0004912516
+name:braun,0.00049045176
+substance:terbinafine,0.00047042556
+atc name:psycholeptics,0.0004626771
+substance:amoxicillin,0.00046104562
+company:dohme,0.0004586987
+company:besins,0.00045550516
+name:hct,0.00045463388
+atc name:atenolol,0.0004526431
+atc name:dabigatran,0.00045121004
+atc name:levocetirizine,0.0004464417
+atc name:factor,0.00044130962
+company:zambon,0.00044011732
+company:kenvue,0.00043061643
+substance:rivaroxaban,0.00041986862
+company:galderma,0.0004185818
+company:kalceks,0.00041437292
+substance:pregabalin,0.00041015763
+atc name:naproxen,0.00041008624
+atc name:disoproxil,0.00040488256
+substance:etanercept,0.00040403625
+atc name:apixaban,0.0004008154
+company:aguettant,0.00039868196
+substance:desogestrel,0.00038698697
+atc name:domperidone,0.0003804652
+substance:rosuvastatin,0.00037326053
+atc_level2_D06,0.00037228494
+name:80,0.0003712402
+name:370,0.00037053885
+substance:diazepam,0.00036548934
+name:ezetimibe,0.00035902247
+atc name:melatonin,0.0003573493
+name:gbq,0.00035594485
+substance:methylphenidate,0.00035536557
+substance:hydrogen,0.00035296916
+substance:macrogol,0.0003464407
+substance:alprazolam,0.00034627144
+substance:ciprofloxacin,0.00034078013
+name:70,0.00033789934
+atc name:diazepam,0.0003358257
+atc name:denosumab,0.00032832325
+name:11,0.000327121
+substance:pegol,0.0003241892
+substance:propionate,0.00032278715
+atc_level2_C03,0.00032049493
+atc name:virus,0.00031822678
+company:gilead,0.00031605116
+name:vg,0.0003141079
+substance:sertraline,0.00031279185
+company:mylan,0.00031184754
+atc_level2_C08,0.00030335103
+atc name:iodine,0.00029750803
+company:ceres,0.00029722418
+substance:denosumab,0.00029643576
+substance:pneumococcal,0.00029383713
+company:imaging,0.00029298203
+atc_level1_D,0.00029182035
+substance:recombinant,0.00029131904
+substance:enoxaparin,0.00029012837
+atc name:moxifloxacin,0.00028796506
+substance:budesonide,0.00028387143
+atc_level2_D05,0.0002691283
+name:plus,0.00026429762
+substance:immunoglobulin,0.0002621893
+atc name:betahistine,0.00025643493
+substance:sitagliptin,0.0002500428
+name:140,0.00025003828
+name:transderm,0.0002447433
+name:escitalopram,0.00024382121
+atc name:lamivudine,0.00024231197
+name:pomp,0.00023479329
+substance:candesartan,0.00023333557
+name:02,0.00023165633
+company:substipharm,0.00022974767
+atc name:tacrolimus,0.00022733731
+name:gasvormige,0.0002261679
+name:240,0.00021911487
+company:bailleul,0.00021845606
+substance:beta,0.00021629233
+company:eesv,0.00021561794
+atc_level2_A05,0.00021531286
+company:teofarma,0.00021378035
+substance:iron,0.00019953403
+company:bausch,0.00019784432
+substance:succinate,0.00019735326
+substance:virus,0.00019589435
+company:curium,0.0001916076
+name:tramadol,0.00018565795
+atc name:morphine,0.00018496662
+company:bayer,0.0001839569
+company:consumer,0.00018226531
+atc name:minoxidil,0.00018224024
+substance:normal,0.00017893469
+atc_level2_H02,0.00017712163
+substance:trihydrate,0.00017644932
+atc_level2_L02,0.0001760308
+atc name:alfa,0.00017342584
+name:36,0.00017054801
+company:services,0.00016677333
+atc name:cefuroxime,0.00016601008
+atc_level2_A12,0.00016548508
+atc name:levonorgestrel,0.00015912193
+atc name:dienogest,0.00015768936
+company:france,0.00015538937
+company:bracco,0.00015533488
+atc_level1_S,0.00014824292
+company:care,0.00014727809
+name:tadalafil,0.00014681614
+company:behring,0.00014172046
+company:eumedica,0.00013699662
+company:ge,0.00013348012
+atc name:chloride,0.00012982957
+name:2000,0.00012699948
+atc name:aflibercept,0.00012513125
+substance:methotrexate,0.00012382277
+name:atorvastatine,0.00012279046
+company:dr,0.00012265488
+name:pregabaline,0.00012198538
+atc name:hydrochlorothiazide,0.00012087564
+substance:morphine,0.00011662376
+atc name:itraconazole,0.000115565126
+atc name:dasatinib,0.000114787326
+atc name:estradiol,0.00010937286
+company:norgine,0.000103496684
+substance:placebo,0.0001027839
+name:paroxetine,0.0001020779
+name:sodium,9.958861e-05
+atc name:drospirenone,9.856369e-05
+atc name:agents,9.577836e-05
+atc_level2_A08,9.5241325e-05
+substance:acetylsalicylic,9.501353e-05
+atc_level2_V01,9.239836e-05
+company:austria,9.235192e-05
+name:sertraline,9.059486e-05
+atc name:inactivated,9.055754e-05
+name:45,8.960145e-05
+atc name:nebivolol,8.9277564e-05
+atc name:incl,8.650323e-05
+substance:conjugated,8.404733e-05
+company:fabre,8.4004336e-05
+name:800,8.35758e-05
+company:phoenix,7.911542e-05
+company:effik,7.7495584e-05
+substance:clarithromycine,7.682412e-05
+substance:antigen,7.6695585e-05
+atc name:fluticasone,7.6293974e-05
+name:instant,7.5414944e-05
+substance:ezetimibe,6.6821536e-05
+atc name:potassium,6.644433e-05
+atc_level2_M09,6.595461e-05
+name:risperdal,6.572073e-05
+atc name:gadoteric,6.294956e-05
+substance:monohydrate,5.9725833e-05
+company:advanz,5.6178156e-05
+substance:celecoxib,5.5605073e-05
+name:inhalatiepdr,5.4912864e-05
+substance:gabapentin,5.3500466e-05
+atc name:zolpidem,5.1304865e-05
+atc name:trastuzumab,4.972371e-05
+substance:mirtazapine,4.7986417e-05
+atc name:mometasone,4.628347e-05
+company:melisana,4.5857196e-05
+atc name:cetirizine,4.4916866e-05
+substance:irbesartan,4.382648e-05
+atc name:diuretics,4.3732605e-05
+substance:fluconazole,4.248626e-05
+company:medac,4.0065726e-05
+name:forte,3.89864e-05
+atc name:calcium,3.4462028e-05
+substance:aciclovir,3.4109184e-05
+name:pomalidomide,3.3656408e-05
+atc name:gestodene,3.3292992e-05
+atc name:hepatitis,2.9756706e-05
+name:air,2.9247452e-05
+company:alfasigma,2.8650122e-05
+substance:adalimumab,2.720065e-05
+company:gentili,2.4000059e-05
+atc name:vilanterol,2.3860073e-05
+name:03,2.1794625e-05
+atc name:chlorhexidine,2.0908026e-05
+substance:aripiprazole,2.0020498e-05
+atc name:methylphenidate,1.6146976e-05
+atc name:lorazepam,1.20850655e-05
+name:aripiprazole,1.184143e-05
+atc_level2_A14,0.0
+atc_level2_B06,0.0
+atc_level2_C04,0.0
+atc_level2_D02,0.0
+atc_level2_A13,0.0
+atc_level2_D04,0.0
+company:astrazeneca,0.0
+company:atnahs,0.0
+company:benckiser,0.0
+company:biocodex,0.0
+company:biocon,0.0
+company:biologics,0.0
+atc_level2_D03,0.0
+atc_level2_A09,0.0
+company:biovitrum,0.0
+company:malta,0.0
+company:ma,0.0
+company:lomb,0.0
+company:liquide,0.0
+company:linde,0.0
+company:lilly,0.0
+atc_level2_D07,0.0
+company:médicament,0.0
+company:myers,0.0
+company:mundipharma,0.0
+company:mesto,0.0
+company:messer,0.0
+company:medical,0.0
+company:air,0.0
+company:abacus,0.0
+name:zuurstof,0.0
+name:zolgensma,0.0
+company:kft,0.0
+company:kabi,0.0
+company:janssen,0.0
+company:istituto,0.0
+company:ingelheim,0.0
+company:impexeco,0.0
+company:hungary,0.0
+company:heel,0.0
+company:gas,0.0
+company:farmaceutici,0.0
+company:boiron,0.0
+company:corp,0.0
+company:cooper,0.0
+company:cis,0.0
+company:labs,0.0
+company:krka,0.0
+atc_level2_M04,0.0
+atc_level2_J07,0.0
+atc_level2_J04,0.0
+atc_level2_H05,0.0
+atc_level2_H04,0.0
+atc_level2_H03,0.0
+atc_level2_G01,0.0
+company:geie,0.0
+company:menarini,0.0
+company:csl,0.0
+company:plc,0.0
+company:pierre,0.0
+company:pi,0.0
+company:pharmaceutical,0.0
+company:serb,0.0
+company:schwabe,0.0
+company:santé,0.0
+company:sankyo,0.0
+company:samsung,0.0
+company:sa,0.0
+company:roche,0.0
+company:richter,0.0
+atc name:sumatriptan,0.0
+atc name:sulfate,0.0
+company:melsungen,0.0
+atc name:solutions,0.0
+atc name:solifenacin,0.0
+atc name:sitagliptin,0.0
+atc name:sildenafil,0.0
+atc name:sertraline,0.0
+atc name:tocilizumab,0.0
+atc name:thiazides,0.0
+atc name:thallium,0.0
+atc name:terbinafine,0.0
+atc name:tenofovir,0.0
+atc name:technetium,0.0
+atc name:tamsulosin,0.0
+atc name:tadalafil,0.0
+company:tilman,0.0
+atc name:solvents,0.0
+name:perit,0.0
+company:medicine,0.0
+company:gx,0.0
+company:grindeks,0.0
+company:germany,0.0
+company:operations,0.0
+company:opella,0.0
+company:novo,0.0
+company:nl,0.0
+company:nederland,0.0
+atc name:valsartan,0.0
+atc name:v07ab,0.0
+atc name:tramadol,0.0
+substance:30ch,0.0
+company:products,0.0
+substance:197,0.0
+substance:15ch,0.0
+substance:123,0.0
+company:pharmaand,0.0
+company:otsuka,0.0
+company:orphan,0.0
+company:orion,0.0
+atc_level1_P,0.0
+atc name:zolmitriptan,0.0
+atc name:vitamin,0.0
+atc name:venlafaxine,0.0
+company:reckitt,0.0
+company:qualiphar,0.0
+company:publ,0.0
+substance:200k,0.0
+substance:clavulanic,0.0
+atc name:erythropoietin,0.0
+atc name:dimethyl,0.0
+atc name:diclofenac,0.0
+atc name:desloratadine,0.0
+atc name:comt,0.0
+atc name:combination,0.0
+name:druppels,0.0
+atc name:risperidone,0.0
+atc name:perampanel,0.0
+atc name:omalizumab,0.0
+atc name:moxonidine,0.0
+atc name:methotrexate,0.0
+atc name:lercanidipine,0.0
+name:red,0.0
+atc name:infliximab,0.0
+company:biogen,0.0
+name:products,0.0
+name:calcium,0.0
+atc name:voriconazole,0.0
+atc name:ustekinumab,0.0
+atc name:telmisartan,0.0
+atc name:somatropin,0.0
+atc name:salmeterol,0.0
+name:30k,0.0
+atc name:krypton,0.0
+atc name:gas,0.0
+atc name:fesoterodine,0.0
+substance:triglycerides,0.0
+atc name:lamotrigine,0.0
+company:rare,0.0
+company:diseases,0.0
+atc name:semaglutide,0.0
+atc name:rivastigmine,0.0
+atc name:pravastatin,0.0
+atc name:donepezil,0.0
+atc name:81mkr,0.0
+atc name:iohexol,0.0
+atc name:doxorubicin,0.0
+atc name:conjugated,0.0
+atc name:clopidogrel,0.0
+atc name:18f,0.0
+substance:digluconate,0.0
+substance:album,0.0
+substance:olanzapine,0.0
+substance:oil,0.0
+substance:officinalis,0.0
+substance:officinale,0.0
+substance:nux,0.0
+substance:nitrous,0.0
+substance:omega,0.0
+atc name:vit,0.0
+atc name:polysaccharides,0.0
+name:7ch,0.0
+substance:phosphoricum,0.0
+substance:phosphate,0.0
+substance:phenylalanine,0.0
+substance:oxygen,0.0
+substance:onasemnogene,0.0
+substance:olmesartan,0.0
+substance:acetylcysteine,0.0
+name:medicinaal,0.0
+name:medicin,0.0
+name:kraan,0.0
+atc_level2_S03,0.0
+atc_level2_S02,0.0
+atc_level2_R06,0.0
+atc_level2_R01,0.0
+atc_level2_P03,0.0
+atc_level2_P02,0.0
+company:chiesi,0.0
+company:branch,0.0
+name:capsule,0.0
+name:30ch,0.0
+name:131,0.0
+substance:cetirizine,0.0
+atc_level2_X,0.0
+atc_level2_V10,0.0
+atc_level2_V07,0.0
+atc_level2_V04,0.0
+name:voor,0.0
+name:vloeib,0.0
+name:viaflo,0.0
+name:verp,0.0
+name:vent,0.0
+name:valsartan,0.0
+name:dosisaerosol,0.0
+name:curium,0.0
+name:sildenafil,0.0
+name:samengep,0.0
+company:therapeutics,0.0
+name:123i,0.0
+company:innovations,0.0
+company:hospira,0.0
+name:pantoprazole,0.0
+name:nacl,0.0
+name:kg,0.0
+name:iodide,0.0
+name:generator,0.0
+name:synthetique,0.0
+name:sol,0.0
+name:siroop,0.0
+company:perrigo,0.0
+company:joint,0.0
+company:haleon,0.0
+company:eisai,0.0
+name:medicinal,0.0
+company:alk,0.0
+company:abello,0.0
+name:radionuclide,0.0
+name:klass,0.0
+substance:carbidopa,0.0
+substance:betamethasone,0.0
+substance:aspartic,0.0
+substance:131,0.0
+company:und,0.0
+company:stock,0.0
+company:stada,0.0
+name:montelukast,0.0
+name:mol,0.0
+name:mk,0.0
+name:medicine,0.0
+company:biologicals,0.0
+atc name:acetylcysteine,0.0
+atc name:abeparvovec,0.0
+atc name:a12ax,0.0
+atc name:bisoprolol,0.0
+atc name:beclometasone,0.0
+atc name:b05db,0.0
+atc name:atorvastatin,0.0
+atc name:aspart,0.0
+atc name:aripiprazole,0.0
+atc name:amoxicillin,0.0
+atc name:amlodipine,0.0
+substance:hexahydrate,0.0
+substance:hepar,0.0
+substance:glycine,0.0
+company:srl,0.0
+substance:ferrum,0.0
+substance:fentanyl,0.0
+substance:factor,0.0
+substance:ethanol,0.0
+substance:symphytum,0.0
+substance:sulfur,0.0
+substance:suis,0.0
+substance:serine,0.0
+substance:root,0.0
+substance:proline,0.0
+substance:pramipexole,0.0
+substance:povidone,0.0
+substance:vomica,0.0
+substance:valine,0.0
+substance:formoterol,0.0
+atc name:ciprofloxacin,0.0
+substance:chlorhexidine,0.0
+substance:chamomilla,0.0
+substance:ch,0.0
+atc name:emtricitabine,0.0
+atc name:electrolytes,0.0
+atc name:drugs,0.0
+atc name:dolutegravir,0.0
+atc name:diluting,0.0
+substance:d4,0.0
+substance:d30,0.0
+substance:d3,0.0
+substance:d2,0.0
+substance:d10,0.0
+atc name:acetylsalicylic,0.0
+substance:clavatum,0.0
+substance:cilexetil,0.0
+atc name:201tl,0.0
+atc name:123i,0.0
+substance:zinc,0.0
+substance:water,0.0
+substance:nicotine,0.0
+substance:nebivolol,0.0
+substance:napellus,0.0
+substance:mt,0.0
+atc name:alprazolam,0.0
+atc name:air,0.0
+atc name:adm,0.0
+atc name:adalimumab,0.0
+substance:crm,0.0
+substance:glutamic,0.0
+substance:epoetin,0.0
+substance:entacapone,0.0
+substance:desloratadine,0.0
+substance:colocynthis,0.0
+substance:coagulation,0.0
+name:kalium,0.0
+atc name:azithromycin,0.0
+atc name:alafenamide,0.0
+atc name:131i,0.0
+substance:sulfuricum,0.0
+substance:soyabean,0.0
+substance:olive,0.0
+substance:levodopa,0.0
+substance:tyrosine,0.0
+substance:muriaticum,0.0
+name:boiron,0.0
+name:bisoprolol,0.0
+name:bar,0.0
+name:9ch,0.0
+atc name:celecoxib,0.0
+atc name:buprenorphine,0.0
+name:200k,0.0
+name:15ch,0.0
+substance:18,0.0
+name:dialyse,0.0
+atc name:fumarate,0.0
+substance:polysaccharide,0.0
+name:healthcare,0.0
+substance:hesperidin,0.0
+substance:tryptophan,0.0
+substance:threonine,0.0
+substance:taurine,0.0
+substance:tadalafil,0.0
+substance:tacrolimus,0.0
+substance:levetiracetam,0.0
+substance:leucine,0.0
+substance:leaf,0.0
+substance:lactate,0.0
+substance:kalium,0.0
+substance:isoleucine,0.0
+substance:iodine,0.0
+substance:iodinated,0.0
+substance:montana,0.0
+substance:glycerophosphate,0.0
+substance:mk,0.0
+substance:methylprednisolone,0.0
+substance:methionine,0.0
+substance:mercurius,0.0
+substance:lysine,0.0
+substance:lycopodium,0.0
+name:5ch,0.0
+name:glucose,0.0
+name:gebr,0.0
+name:gascilinder,0.0
+name:parent,0.0
+name:oogdruppels,0.0
+name:olanzapine,0.0
+name:neusspray,0.0
+substance:mometasone,0.0
+atc name:pomalidomide,0.0
+atc name:perindopril,0.0
+atc name:paroxetine,0.0
+atc name:pantoprazole,0.0
+atc name:paliperidone,0.0
+atc name:paclitaxel,0.0
+atc name:oxygen,0.0
+atc name:rosuvastatin,0.0
+atc name:ramipril,0.0
+atc name:purified,0.0
+atc name:progestogen,0.0
+atc name:products,0.0
+atc name:preparations,0.0
+atc name:pregabalin,0.0
+atc name:citalopram,0.0
+atc name:levetiracetam,0.0
+atc name:lenalidomide,0.0
+atc name:lactamase,0.0
+atc name:ivacaftor,0.0
+atc name:isotretinoin,0.0
+atc name:irrigating,0.0
+atc name:iron,0.0
+atc name:irbesartan,0.0
+atc name:medical,0.0
+atc name:magnesium,0.0
+atc name:loperamide,0.0
+atc name:lisinopril,0.0
+atc name:lidocaine,0.0
+atc name:levothyroxine,0.0
+atc name:pramipexole,0.0
+company:swedish,0.0
+substance:toxoid,0.0
+company:squibb,0.0
+company:sol,0.0
+company:sharp,0.0
+atc name:toxin,0.0
+substance:10,0.0
+company:winthrop,0.0
+company:willmar,0.0
+company:vertex,0.0
+company:vantive,0.0
+company:unlimited,0.0
+company:uc,0.0
+company:trading,0.0
+atc name:povidone,0.0
+atc name:nicotine,0.0
+atc name:montelukast,0.0
+atc name:mirtazapine,0.0
+atc name:methylprednisolone,0.0
+atc name:metformin,0.0
+substance:calcarea,0.0
+atc name:oxycodone,0.0
+atc name:ondansetron,0.0
+atc name:onasemnogene,0.0
+atc name:omeprazole,0.0
+atc name:olmesartan,0.0
+atc name:olanzapine,0.0
+atc name:normal,0.0
+atc name:nitrous,0.0
+atc name:nitric,0.0
+atc name:hypertonic,0.0
+atc name:glycopyrronium,0.0
+atc name:gemcitabine,0.0
+atc name:gabapentin,0.0
+atc name:formoterol,0.0
+atc name:follitropin,0.0
+atc name:fluconazole,0.0
+atc name:flecainide,0.0
+atc name:iodide,0.0
+atc name:iobenguane,0.0
+atc name:intravascular,0.0
+atc name:insulin,0.0
+atc name:inhibitor,0.0
+atc name:immunoglobulins,0.0
+atc name:levodopa,0.0
+atc name:ibuprofen,0.0
+atc name:carbohydrates,0.0
+atc name:candesartan,0.0
+atc name:budesonide,0.0
+atc name:botulinum,0.0
+substance:iodide,0.0
+substance:iobenguane,0.0
+substance:histidine,0.0
+atc name:desogestrel,0.0
+atc name:decarboxylase,0.0
+atc name:darbepoetin,0.0
+atc name:colecalciferol,0.0
+atc name:coagulation,0.0
+atc name:clindamycin,0.0
+atc name:imatinib,0.0
+substance:abeparvovec,0.0
+substance:9ch,0.0
+substance:7ch,0.0
+substance:60,0.0
+substance:5ch,0.0
+substance:30k,0.0
+atc name:mesalazine,0.0
+atc name:medoxomil,0.0
+substance:bryonia,0.0
+substance:belladonna,0.0
+substance:aspart,0.0
+substance:arnica,0.0
+substance:alanine,0.0
+substance:aconitum,0.0
+atc name:estrogen,0.0
+atc name:esomeprazole,0.0
+atc name:escitalopram,0.0
+atc name:enoxaparin,0.0
+substance:emtricitabine,0.0
+substance:echinacea,0.0
+substance:dry,0.0
+substance:d8,0.0
+substance:d6,0.0
+atc name:fentanyl,0.0
+atc name:ezetimibe,0.0
+atc name:excl,0.0
+atc name:etoricoxib,0.0
+atc name:ethinylestradiol,0.0
+atc name:etexilate,0.0
+atc name:etanercept,0.0
+substance:acidum,0.0

@@ -1,0 +1,365 @@
+,0
+company:usa,0.54311323
+therapeutic_category_Psychiatry,0.3492463
+company:llc,0.20199117
+product_type_HUMAN PRESCRIPTION DRUG,0.1934667
+company:pharmaceuticals,0.18572359
+company:pfizer,0.16162492
+brand:dextrose,0.14453319
+substance:dimesylate,0.12396845
+therapeutic_category_Anesthesia,0.10873926
+company:eugia,0.094086125
+company:accord,0.08971593
+route_ORAL,0.07744323
+brand:sodium,0.07373033
+company:hikma,0.06990831
+therapeutic_category_Cardiovascular,0.069649234
+company:company,0.064930305
+brand:epinephrine,0.0632254
+brand:bupivacaine,0.058582753
+route_INFILTRATION | PERINEURAL,0.057941258
+route_NA,0.055690687
+substance:hydrochloride,0.05491504
+therapeutic_category_Anti-Infective,0.053429868
+route_INTRAMUSCULAR | INTRAVENOUS,0.052707873
+brand:hydrochloride,0.049274556
+brand:quinapril,0.04927204
+company:aurobindo,0.049031492
+therapeutic_category_Analgesia/Addiction,0.048400212
+substance:bupivacaine,0.046765752
+company:hospira,0.04566681
+company:lannett,0.041941233
+dosage_form_Injection,0.04077805
+substance:phosphate,0.039947685
+company:oryza,0.037073784
+route_INTRAVENOUS,0.036346544
+substance:lidocaine,0.03611853
+company:granules,0.035066355
+company:pharma,0.03484748
+company:healthcare,0.034343652
+company:somerset,0.031627208
+dosage_form_Tablet,0.031258453
+route_INTRAMUSCULAR | INTRAVENOUS | SUBCUTANEOUS,0.029609576
+brand:citrate,0.029123062
+company:pharmaceutical,0.029101957
+company:gland,0.026548695
+brand:ketorolac,0.025274873
+route_INTRAMUSCULAR,0.024360688
+company:icu,0.023031475
+company:fresenius,0.022856096
+company:teva,0.022643274
+company:baxter,0.022634462
+substance:bitartrate,0.0217403
+brand:acetate,0.018584527
+brand:furosemide,0.018481057
+brand:marcaine,0.018110208
+therapeutic_category_Oncology,0.018031053
+substance:acetate,0.017891577
+substance:sodium,0.017119331
+company:sagent,0.017106319
+substance:dexmedetomidine,0.017017717
+company:chartwell,0.016964441
+company:mylan,0.016430616
+therapeutic_category_Hematology,0.01574495
+substance:anhydrous,0.015657235
+brand:midazolam,0.015025483
+brand:carboplatin,0.014340913
+brand:rocuronium,0.014200122
+route_SUBARACHNOID,0.013798123
+route_EPIDURAL | RETROBULBAR,0.013551759
+brand:ropivacaine,0.013106956
+brand:dopamine,0.012725893
+substance:etomidate,0.012119686
+therapeutic_category_Rheumatology | Oncology,0.011249371
+brand:water,0.0107675325
+substance:sulfate,0.010072076
+route_EPIDURAL | INFILTRATION | PERINEURAL,0.0098515395
+brand:mpf,0.009353359
+brand:amphetamine,0.009240014
+brand:sensorcaine,0.008668408
+company:holdings,0.008546678
+brand:lidocaine,0.008527927
+substance:monohydrate,0.008523401
+brand:bromide,0.008294316
+brand:bicarbonate,0.007179167
+route_EPIDURAL | INFILTRATION | INTRACAUDAL,0.00715774
+route_EPIDURAL | INFILTRATION | INTRACAUDAL | PERINEURAL,0.0071314173
+brand:remifentanil,0.0069158743
+company:epic,0.006869381
+substance:amphetamine,0.006808317
+brand:azacitidine,0.0066919983
+substance:acid,0.006420698
+brand:dexmedetomidine,0.0063592
+route_PERINEURAL,0.006286099
+therapeutic_category_Endocrinology/Metabolism | Gastroenterology | Other | Pediatric,0.006197404
+therapeutic_category_Endocrinology/Metabolism,0.0061485255
+substance:lorazepam,0.006049975
+substance:epinephrine,0.0058576087
+therapeutic_category_Neurology,0.0058436575
+therapeutic_category_Anesthesia | Pediatric,0.0058202
+substance:dextrose,0.005740689
+substance:meperidine,0.005547168
+company:health,0.0053376323
+brand:cefotaxime,0.0052675353
+brand:vyvanse,0.0052348403
+substance:hydromorphone,0.0052121617
+company:medical,0.005074027
+brand:pf,0.004943915
+brand:rifampin,0.004907298
+therapeutic_category_Dermatology | Endocrinology/Metabolism | Gastroenterology | Hematology | Neurology | Oncology | Ophthalmology | Other | Pulmonary/Allergy | Rheumatology,0.004802188
+route_INTRALESIONAL | INTRAMUSCULAR | INTRASYNOVIAL | SOFT TISSUE,0.004755777
+company:huons,0.0042963857
+company:inforlife,0.0041195056
+company:braun,0.004073342
+company:lupin,0.0039995625
+company:meitheal,0.003970623
+therapeutic_category_Endocrinology/Metabolism | Gastroenterology | Pediatric | Total Parenteral Nutrition,0.0038287183
+brand:sulfate,0.00380336
+route_EPIDURAL | PERINEURAL,0.0037318207
+substance:remifentanil,0.0035097015
+company:anthea,0.0034022122
+brand:dimesylate,0.0032023601
+substance:methylphenidate,0.0032012593
+brand:methotrexate,0.0032002488
+route_EPIDURAL | INTRACAUDAL | PERINEURAL,0.0031962863
+route_INTRA-ARTICULAR | INTRALESIONAL | INTRAMUSCULAR | INTRAVENOUS | SOFT TISSUE,0.0027992912
+brand:xylocaine,0.002783546
+route_INTRA-ARTERIAL | INTRAMUSCULAR | INTRATHECAL | INTRAVENOUS,0.002714952
+brand:morphine,0.002709196
+"dosage_form_Powder, For Solution",0.0026987898
+substance:clindamycin,0.0024912367
+brand:heparin,0.0024480245
+brand:hydromorphone,0.0024435597
+company:amneal,0.0024188382
+brand:etomidate,0.0024091103
+therapeutic_category_Other,0.0022938335
+dosage_form_Capsule,0.0021835994
+brand:clindamycin,0.0021490674
+substance:carboplatin,0.0020349147
+brand:dobutamine,0.0020201625
+brand:ifosfamide,0.001894124
+company:solco,0.0017470544
+company:industries,0.0016949489
+brand:methylprednisolone,0.0015921739
+company:avet,0.0015535636
+company:labs,0.0013840083
+brand:atropine,0.0013492883
+substance:methylprednisolone,0.001310939
+substance:morphine,0.0012448968
+brand:dexamethasone,0.0012283251
+dosage_form_Spray,0.0010938032
+brand:liraglutide,0.0010414935
+substance:ifosfamide,0.0010361251
+company:hengrui,0.000971918
+route_EPIDURAL | INFILTRATION,0.00096242374
+brand:methylphenidate,0.00088276394
+substance:taurine,0.0007260782
+route_EPIDURAL,0.00072140153
+therapeutic_category_Analgesia/Addiction | Pediatric,0.00069300656
+brand:spinal,0.00068619347
+route_EPIDURAL | INTRACAUDAL | PERINEURAL | INFILTRATION,0.00041538628
+company:institutional,0.00040921904
+brand:travasol,0.00038150995
+substance:alanine,0.00033200014
+route_INTRAMUSCULAR | INTRATHECAL | INTRAVENOUS | SUBCUTANEOUS,0.00032462936
+therapeutic_category_Analgesia/Addiction | Gastroenterology | Pediatric | Pulmonary/Allergy,0.00029502853
+brand:depo,0.0002926754
+substance:promethazine,0.00026994376
+brand:aminosyn,0.00025207803
+substance:ropivacaine,0.00021751823
+brand:phosphate,0.00018662107
+brand:chloride,0.00017043544
+therapeutic_category_Rheumatology,0.00016657136
+company:laboratories,0.00011590206
+route_INTRA-ARTICULAR | INTRALESIONAL | INTRAMUSCULAR | SOFT TISSUE,0.000106907115
+brand:promethazine,7.4691976e-05
+substance:tyrosine,3.5784567e-05
+dosage_form_Ophthalmic Solution,0.0
+route_RETROBULBAR | TOPICAL,0.0
+therapeutic_category_Analgesia/Addiction | Gastroenterology | Other | Pulmonary/Allergy,0.0
+dosage_form_Oral Solution,0.0
+product_type_NA,0.0
+route_TRANSDERMAL,0.0
+route_SUBCUTANEOUS,0.0
+dosage_form_Ophthalmic Ointment,0.0
+dosage_form_Concentrate,0.0
+"dosage_form_Film, Extended Release",0.0
+dosage_form_Irrigant,0.0
+route_EPIDURAL | INTRACAUDAL,0.0
+route_INTRALESIONAL | INTRAMUSCULAR | INTRASYNOVIAL | SOFT TISSUE | INTRA-ARTICULAR,0.0
+substance:glutamic,0.0
+substance:glycine,0.0
+substance:heparin,0.0
+substance:histidine,0.0
+substance:hydrochlorothiazide,0.0
+substance:isoleucine,0.0
+substance:ketorolac,0.0
+route_OPHTHALMIC,0.0
+substance:dexamethasone,0.0
+substance:dextroamphetamine,0.0
+substance:dopamine,0.0
+substance:fentanyl,0.0
+substance:flurazepam,0.0
+substance:furosemide,0.0
+brand:percent,0.0
+"dosage_form_Tablet, Chewable",0.0
+route_ENDOTRACHEAL | INTRAMEDULLARY | INTRAMUSCULAR | INTRAVENOUS | SUBCUTANEOUS,0.0
+substance:cysteine,0.0
+brand:infumorph,0.0
+brand:kyxata,0.0
+substance:methotrexate,0.0
+brand:lisdexamfetamine,0.0
+brand:lorazepam,0.0
+route_INTRA-ARTICULAR | INTRALESIONAL | INTRAMUSCULAR | INTRASYNOVIAL | SOFT TISSUE,0.0
+brand:naropin,0.0
+substance:dobutamine,0.0
+brand:acid,0.0
+brand:fentanyl,0.0
+substance:valine,0.0
+brand:free,0.0
+company:par,0.0
+brand:hydrochlorothiazide,0.0
+route_EPIDURAL | INTRATHECAL,0.0
+route_EPIDURAL | INTRATHECAL | INTRAVENOUS,0.0
+company:jiangsu,0.0
+route_INFILTRATION,0.0
+company:hq,0.0
+route_INFILTRATION | INTRAVENOUS,0.0
+route_INTRA-ARTERIAL | INTRAMUSCULAR | INTRAVENOUS,0.0
+brand:flurazepam,0.0
+route_NASAL,0.0
+substance:threonine,0.0
+substance:tromethamine,0.0
+substance:tryptophan,0.0
+substance:valproate,0.0
+substance:water,0.0
+substance:propranolol,0.0
+substance:quinapril,0.0
+route_IRRIGATION,0.0
+substance:rifampin,0.0
+brand:ii,0.0
+substance:saccharate,0.0
+substance:serine,0.0
+brand:medrol,0.0
+brand:meperidine,0.0
+therapeutic_category_Anti-Infective | Pediatric,0.0
+therapeutic_category_Anti-Infective | Ophthalmology,0.0
+brand:metronidazole,0.0
+therapeutic_category_Anesthesia | Neurology | Pediatric,0.0
+brand:precedex,0.0
+brand:ifex,0.0
+therapeutic_category_Anesthesia | Neurology,0.0
+substance:rocuronium,0.0
+company:medefil,0.0
+company:milla,0.0
+company:molecular,0.0
+company:nordisk,0.0
+company:novadoz,0.0
+company:janssen,0.0
+company:kabi,0.0
+company:limited,0.0
+company:caplin,0.0
+company:care,0.0
+company:corp,0.0
+company:critical,0.0
+company:djb,0.0
+substance:bromide,0.0
+company:exela,0.0
+company:ferring,0.0
+company:azurity,0.0
+company:aspiro,0.0
+company:aventis,0.0
+company:avyxa,0.0
+substance:acetyl,0.0
+substance:alfa,0.0
+substance:arginine,0.0
+substance:aspartate,0.0
+substance:aspartic,0.0
+substance:atropine,0.0
+substance:azacitidine,0.0
+company:elite,0.0
+brand:amidate,0.0
+brand:amino,0.0
+brand:anhydrous,0.0
+brand:aspartate,0.0
+brand:ativan,0.0
+route_INTRA-ARTICULAR,0.0
+therapeutic_category_Pulmonary/Allergy,0.0
+therapeutic_category_Total Parenteral Nutrition,0.0
+brand:dilaudid,0.0
+brand:phenergan,0.0
+therapeutic_category_Gastroenterology,0.0
+therapeutic_category_Gastroenterology | Other | Pediatric,0.0
+therapeutic_category_Neurology | Other,0.0
+route_INTRAVENOUS | SUBCUTANEOUS,0.0
+therapeutic_category_Oncology | Pediatric,0.0
+therapeutic_category_Oncology | Rheumatology,0.0
+therapeutic_category_Ophthalmology,0.0
+brand:dextroamphetamine,0.0
+brand:duramorph,0.0
+therapeutic_category_Cardiovascular | Pediatric | Renal,0.0
+therapeutic_category_Endocrinology/Metabolism | Gastroenterology | Pediatric,0.0
+brand:cii,0.0
+brand:cleocin,0.0
+brand:clinisol,0.0
+brand:concerta,0.0
+brand:cromolyn,0.0
+brand:demerol,0.0
+therapeutic_category_Oncology | Other,0.0
+brand:valproate,0.0
+brand:xenpozyme,0.0
+company:alembic,0.0
+company:alvogen,0.0
+brand:saccharate,0.0
+brand:sterile,0.0
+brand:sulfite,0.0
+brand:tablets,0.0
+brand:transdermal,0.0
+substance:benzathine,0.0
+substance:bicarbonate,0.0
+brand:adderall,0.0
+brand:plenamine,0.0
+company:sunrise,0.0
+brand:propranolol,0.0
+brand:relexxii,0.0
+substance:metronidazole,0.0
+substance:midazolam,0.0
+substance:olipudase,0.0
+substance:penicillin,0.0
+substance:phenylalanine,0.0
+substance:proline,0.0
+substance:leucine,0.0
+substance:liraglutide,0.0
+substance:lisdexamfetamine,0.0
+substance:lysine,0.0
+substance:methionine,0.0
+brand:premasol,0.0
+company:takeda,0.0
+company:teyro,0.0
+company:therapeutics,0.0
+company:vertical,0.0
+company:viatris,0.0
+company:wg,0.0
+company:xgen,0.0
+company:sanofi,0.0
+company:sciences,0.0
+company:specgx,0.0
+company:specialty,0.0
+company:steriles,0.0
+company:sterimax,0.0
+brand:ultiva,0.0
+company:noven,0.0
+company:novo,0.0
+company:otsuka,0.0
+company:piramal,0.0
+company:rhodes,0.0
+company:rising,0.0
+company:sa,0.0
+company:sandoz,0.0
+company:amphastar,0.0
+company:apotex,0.0
+substance:cefotaxime,0.0
+substance:citrate,0.0
+substance:cromolyn,0.0
+brand:tromethamine,0.0
+company:sun,0.0

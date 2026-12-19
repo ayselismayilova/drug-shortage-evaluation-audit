@@ -1,0 +1,24 @@
+FDA grouped CV, without_update_type
+  struct                                         AUC 0.711+-0.007 PR 0.527
+  text only (count)                              AUC 0.638+-0.016 PR 0.439
+  text only (tfidf)                              AUC 0.638+-0.020 PR 0.450
+  struct+text (count)                            AUC 0.704+-0.009 PR 0.501
+  struct+text (tfidf)                            AUC 0.701+-0.011 PR 0.499
+  struct+text (count) - struct: AUC -0.003 [-0.054,+0.047] PR -0.014 [-0.080,+0.048]
+  struct+text (tfidf) - struct: AUC -0.001 [-0.055,+0.048] PR -0.000 [-0.060,+0.058]
+  text only (tfidf) - text only (count): AUC +0.000 [-0.042,+0.044] PR +0.017 [-0.034,+0.076]
+FDA grouped CV, with_update_type
+  struct                                         AUC 0.797+-0.003 PR 0.683
+  text only (count)                              AUC 0.638+-0.016 PR 0.439
+  text only (tfidf)                              AUC 0.638+-0.020 PR 0.450
+  struct+text (count)                            AUC 0.829+-0.009 PR 0.703
+  struct+text (tfidf)                            AUC 0.831+-0.008 PR 0.699
+  struct+text (count) - struct: AUC +0.036 [-0.005,+0.078] PR +0.032 [-0.011,+0.080]
+  struct+text (tfidf) - struct: AUC +0.040 [-0.005,+0.087] PR +0.027 [-0.023,+0.079]
+  text only (tfidf) - text only (count): AUC +0.000 [-0.042,+0.044] PR +0.017 [-0.034,+0.076]
+FDA protocols (struct+text count, with category, no update_type)
+  A bootstrap then random split    AUC 0.877+-0.028 PR 0.784
+  B random split                   AUC 0.854+-0.030 PR 0.747
+  C split then bootstrap train     AUC 0.811+-0.044 PR 0.683
+  D group split                    AUC 0.709+-0.061 PR 0.559
+  E chronological 80/20            AUC 0.811+-0.000 PR 0.592

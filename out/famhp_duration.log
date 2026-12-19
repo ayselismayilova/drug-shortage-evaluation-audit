@@ -1,0 +1,10 @@
+duration rows 727 notification ids 712 company-level events 624 substances 385 median 173.0
+  A bootstrap then random split (with text)    R2 1.000+-0.000 MAE 3.5 RMSE 6.6
+  A2 same, without Reason/Impact text          R2 1.000+-0.000 MAE 3.9 RMSE 7.2
+  B random split, no bootstrap                 R2 0.931+-0.022 MAE 78.3 RMSE 166.0
+  C split first, bootstrap train only          R2 0.928+-0.027 MAE 79.1 RMSE 169.4
+  G group split by notification event          R2 0.884+-0.090 MAE 109.3 RMSE 203.2
+  D group split by active substance            R2 0.876+-0.064 MAE 125.0 RMSE 233.2
+  E chronological 80/20                        R2 0.170+-0.000 MAE 52.1 RMSE 78.2
+  baseline (random) median: R2 -0.155 MAE 340.8; mean: R2 -0.009 MAE 409.6
+  baseline (chronological) median: R2 -3.952 MAE 182.8; mean: R2 -26.398 MAE 444.3
