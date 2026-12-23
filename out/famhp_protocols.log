@@ -1,0 +1,10 @@
+FAMHP protocols, static: ATC + static text, no dates
+  A bootstrap then random split    AUC 0.883+-0.020 PR 0.476+-0.030 test prev 0.070 share of test substances also in train 0.84
+  B random split                   AUC 0.783+-0.020 PR 0.295+-0.045 test prev 0.069 share of test substances also in train 0.73
+  C split then bootstrap train     AUC 0.755+-0.018 PR 0.270+-0.039 test prev 0.069 share of test substances also in train 0.65
+  D group split by substance       AUC 0.732+-0.027 PR 0.198+-0.039 test prev 0.069 share of test substances also in train 0.00
+FAMHP protocols, original-style: ATC + dates + text incl. reason
+  A bootstrap then random split    AUC 0.973+-0.003 PR 0.755+-0.027 test prev 0.070 share of test substances also in train 0.84
+  B random split                   AUC 0.952+-0.005 PR 0.596+-0.026 test prev 0.069 share of test substances also in train 0.73
+  C split then bootstrap train     AUC 0.947+-0.006 PR 0.554+-0.025 test prev 0.069 share of test substances also in train 0.65
+  D group split by substance       AUC 0.951+-0.004 PR 0.543+-0.028 test prev 0.069 share of test substances also in train 0.00

@@ -276,5 +276,36 @@ def famhp_extra():
     print(f'  AUC {np.mean([roc_auc_score(y, z) for z in os_]):.3f} PR-AUC {np.mean([average_precision_score(y, z) for z in os_]):.3f} Brier {np.mean([brier_score_loss(y, z) for z in os_]):.3f} (constant-prediction Brier {y.mean()*(1-y.mean()):.3f})')
     cal = pd.DataFrame({'p': o, 'y': y}).groupby(pd.qcut(o, 10, duplicates='drop'), observed=True).mean().round(3); cal.to_csv('out/famhp_calibration.csv'); print(cal.to_string())
 
+def famhp_protocols():
+    """Protocols A-D on the FAMHP status classification (same definitions as for FDA). Protocol E is not defined:
+    every date field (start, creation, publication, last modification) is missing for ~60% of negative rows and for no positive row."""
+    d = pd.read_csv('data/famhp_snapshot_2026-12-16.csv')
+    y = d.label.values.astype(int); g = d.substances_en.fillna('').str.lower().replace('', 'unknown').values; n = len(y)
+    t = lambda c: d[c].fillna('').astype(str)
+    atc = pd.get_dummies(d[['atc_level1', 'atc_level2']].fillna('NA').astype(str)).astype(float)
+    dates = pd.get_dummies(d[['start_year', 'start_month']].astype(str)).astype(float)
+    F = {'name': t('prescriptionName'), 'company': t('packCompanyName'), 'substance': t('substances_en'), 'atc name': t('atc_text')}
+    R = dict(F, reason=t('notificationReason'))
+    sets = [('static: ATC + static text, no dates', atc, F), ('original-style: ATC + dates + text incl. reason', pd.concat([atc, dates], axis=1), R)]
+    rows = []
+    for fs, S, T in sets:
+        print('FAMHP protocols,', fs, flush=True)
+        for name, mode in [('A bootstrap then random split', 'A'), ('B random split', 'B'), ('C split then bootstrap train', 'C'), ('D group split by substance', 'D')]:
+            res = []
+            for s_ in SEEDS:
+                rng = np.random.default_rng(s_); ix = np.arange(n)
+                if mode == 'A':
+                    bs = rng.choice(n, n); tr_, te_ = train_test_split(np.arange(n), test_size=.2, random_state=s_, stratify=y[bs]); tr, te = bs[tr_], bs[te_]
+                elif mode == 'B': tr, te = train_test_split(ix, test_size=.2, random_state=s_, stratify=y)
+                elif mode == 'C':
+                    tr, te = train_test_split(ix, test_size=.2, random_state=s_, stratify=y); tr = rng.choice(tr, len(tr))
+                else: tr, te = next(StratifiedGroupKFold(5, shuffle=True, random_state=s_).split(ix, y, g))
+                Xtr, Xte = design(S, T, tr, te, 'count')
+                p = clf(y[tr], s_).fit(Xtr, y[tr]).predict_proba(Xte)[:, 1]
+                res.append((roc_auc_score(y[te], p), average_precision_score(y[te], p), y[te].mean(), len(set(g[te]) & set(g[tr])) / max(len(set(g[te])), 1)))
+            r = np.array(res); rows.append((fs, name, r[:, 0].mean(), r[:, 0].std(), r[:, 1].mean(), r[:, 1].std(), r[:, 2].mean(), r[:, 3].mean()))
+            print(f'  {name:32s} AUC {r[:,0].mean():.3f}+-{r[:,0].std():.3f} PR {r[:,1].mean():.3f}+-{r[:,1].std():.3f} test prev {r[:,2].mean():.3f} share of test substances also in train {r[:,3].mean():.2f}', flush=True)
+    pd.DataFrame(rows, columns=['feature_set', 'protocol', 'AUC', 'AUC_sd', 'PR_AUC', 'PR_sd', 'test_prevalence', 'substance_overlap']).to_csv('out/famhp_protocols.csv', index=False)
+
 if __name__ == '__main__':
-    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration}[sys.argv[1]]()
+    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration, 'famhp_protocols': famhp_protocols}[sys.argv[1]]()
