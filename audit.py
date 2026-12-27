@@ -307,5 +307,37 @@ def famhp_protocols():
             print(f'  {name:32s} AUC {r[:,0].mean():.3f}+-{r[:,0].std():.3f} PR {r[:,1].mean():.3f}+-{r[:,1].std():.3f} test prev {r[:,2].mean():.3f} share of test substances also in train {r[:,3].mean():.2f}', flush=True)
     pd.DataFrame(rows, columns=['feature_set', 'protocol', 'AUC', 'AUC_sd', 'PR_AUC', 'PR_sd', 'test_prevalence', 'substance_overlap']).to_csv('out/famhp_protocols.csv', index=False)
 
+def famhp_ties():
+    """Sensitivity of the FAMHP duration result under protocol E (chronological 80/20) to the order of rows with identical start dates.
+    Same features and model as famhp_duration; only the tie order inside the sort by start date changes."""
+    from sklearn.preprocessing import LabelEncoder
+    from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
+    from xgboost import XGBRegressor
+    d = pd.read_csv('data/famhp_snapshot_2026-12-16.csv')
+    sd_ = pd.to_datetime(d.startDate, errors='coerce', utc=True); pe = pd.to_datetime(d.presumedEndDate, errors='coerce', utc=True)
+    dur = (pe - sd_).dt.days; dd = d.loc[dur.notna()].copy().reset_index(drop=True); y = dur[dur.notna()].values.astype(float)
+    parts = {c: LabelEncoder().fit_transform(dd[c].fillna('unknown').astype(str)) for c in ['prescriptionName', 'packCompanyName', 'notificationStatus']}
+    s = pd.to_datetime(dd.startDate, utc=True); parts['year'], parts['month'], parts['day'] = s.dt.year.values, s.dt.month.values, s.dt.day.values
+    Xc = pd.DataFrame(parts)
+    def bow(col, p):
+        cv = CountVectorizer(max_features=40, min_df=3, stop_words='english'); m = cv.fit_transform(dd[col].fillna('').astype(str))
+        return pd.DataFrame(m.toarray(), columns=[p + '_' + w for w in cv.get_feature_names_out()])
+    Xf = pd.concat([Xc, bow('notificationReason', 'Reason'), bow('impactString', 'Impact')], axis=1)
+    n = len(y); k = int(.8 * n); sv = np.sort(s.values)
+    print('duration rows', n, 'distinct start dates', s.nunique(), 'split index', k, 'last training date', str(sv[k - 1])[:10], 'first test date', str(sv[k])[:10],
+          'rows sharing the first test date', int((s.values == sv[k]).sum()), flush=True)
+    reg = lambda: XGBRegressor(n_estimators=500, max_depth=5, learning_rate=0.1, subsample=0.9, random_state=42, n_jobs=2, verbosity=0)
+    def score(oo):
+        tr, te = oo[:k], oo[k:]; p = reg().fit(Xf.iloc[tr], y[tr]).predict(Xf.iloc[te])
+        return r2_score(y[te], p), mean_absolute_error(y[te], p), float(np.sqrt(mean_squared_error(y[te], p)))
+    rows = [('file order (as in famhp_duration)',) + score(np.argsort(s.values, kind='stable')),
+            ('reverse file order',) + score(np.lexsort((np.arange(n)[::-1], s.values)))]
+    for sd in range(10):
+        tie = np.random.default_rng(sd).random(n); rows.append((f'random tie order, seed {sd}',) + score(np.lexsort((tie, s.values))))
+    out = pd.DataFrame(rows, columns=['tie_order', 'R2', 'MAE', 'RMSE']); out.to_csv('out/famhp_ties.csv', index=False)
+    for r in rows: print(f'  {r[0]:38s} R2 {r[1]:.3f} MAE {r[2]:.1f} RMSE {r[3]:.1f}', flush=True)
+    rr = out[out.tie_order.str.startswith('random')].R2
+    print(f'  random tie orders: R2 min {rr.min():.3f} max {rr.max():.3f}', flush=True)
+
 if __name__ == '__main__':
-    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration, 'famhp_protocols': famhp_protocols}[sys.argv[1]]()
+    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration, 'famhp_protocols': famhp_protocols, 'famhp_ties': famhp_ties}[sys.argv[1]]()

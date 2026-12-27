@@ -1,0 +1,18 @@
+duration rows 727 distinct start dates 285 split index 581 last training date 2026-11-20 first test date 2026-11-20 rows sharing the first test date 6
+  file order (as in famhp_duration)      R2 0.170 MAE 52.1 RMSE 78.2
+  reverse file order                     R2 -0.024 MAE 55.8 RMSE 86.9
+  random tie order, seed 0               R2 -0.002 MAE 55.2 RMSE 85.9
+  random tie order, seed 1               R2 -0.053 MAE 57.8 RMSE 88.1
+  random tie order, seed 2               R2 0.095 MAE 54.9 RMSE 81.7
+  random tie order, seed 3               R2 0.180 MAE 49.6 RMSE 77.7
+  random tie order, seed 4               R2 0.018 MAE 56.3 RMSE 85.0
+  random tie order, seed 5               R2 0.034 MAE 52.0 RMSE 84.3
+  random tie order, seed 6               R2 0.139 MAE 51.6 RMSE 79.6
+  random tie order, seed 7               R2 0.101 MAE 52.4 RMSE 81.3
+  random tie order, seed 8               R2 0.136 MAE 53.9 RMSE 79.8
+  random tie order, seed 9               R2 0.023 MAE 55.6 RMSE 84.9
+  random tie orders: R2 min -0.053 max 0.180
+
+real	0m3.145s
+user	0m4.998s
+sys	0m0.144s
