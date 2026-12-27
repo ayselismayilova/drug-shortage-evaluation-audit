@@ -339,5 +339,107 @@ def famhp_ties():
     rr = out[out.tie_order.str.startswith('random')].R2
     print(f'  random tie orders: R2 min {rr.min():.3f} max {rr.max():.3f}', flush=True)
 
+# ---------------- robustness: SHAP over seeds, second model families ----------------
+def _fda_inputs():
+    d = pd.read_csv('data/fda_snapshot_2026-12-16.csv'); raw = json.load(open('data/fda_raw_2026-12-16.json'))
+    raw = [x for x in raw if x.get('availability') in ('Available', 'Unavailable')]
+    post = pd.to_datetime([x['initial_posting_date'] for x in raw], format='%m/%d/%Y')
+    y = d.label_binary.values.astype(int); g = d.generic_name.str.lower().values
+    t = lambda c: d[c].fillna('').astype(str)
+    base = pd.get_dummies(d[['dosage_form', 'route', 'product_type']].fillna('NA').astype(str)).astype(float)
+    cat = pd.get_dummies(d[['therapeutic_category']].fillna('NA').astype(str)).astype(float)
+    T = {'brand': t('brand_name'), 'company': t('company_name'), 'substance': t('substance_name')}
+    return y, g, pd.concat([base, cat], axis=1), T, post
+
+def _famhp_inputs():
+    d = pd.read_csv('data/famhp_snapshot_2026-12-16.csv')
+    y = d.label.values.astype(int); g = d.substances_en.fillna('').str.lower().replace('', 'unknown').values
+    t = lambda c: d[c].fillna('').astype(str)
+    atc = pd.get_dummies(d[['atc_level1', 'atc_level2']].fillna('NA').astype(str)).astype(float)
+    F = {'name': t('prescriptionName'), 'company': t('packCompanyName'), 'substance': t('substances_en'), 'atc name': t('atc_text')}
+    return y, g, atc, F
+
+def shap_seeds():
+    """SHAP group shares (share of mean |SHAP|) over five seeds (fold split and model seed), same settings as fda_extra / famhp_extra."""
+    import shap
+    res = {}
+    y, g, S0, T, _ = _fda_inputs()
+    grp_f = lambda z: z.split(':')[0] if ':' in z else ('category' if z.startswith('therapeutic') else 'struct')
+    y2, g2, atc, F = _famhp_inputs()
+    grp_m = lambda z: z.split(':')[0] if ':' in z else 'atc struct'
+    for name, yy, gg, S, TT, fn in [('fda', y, g, S0, T, grp_f), ('famhp', y2, g2, atc, F, grp_m)]:
+        rows = []
+        for sd in SEEDS:
+            acc = {}
+            for tr, te in StratifiedGroupKFold(5, shuffle=True, random_state=sd).split(yy, yy, gg):
+                P, Q, nm = [], [], []
+                for k, sr in TT.items():
+                    v = vec('count').fit(sr.iloc[tr]); P.append(v.transform(sr.iloc[tr])); Q.append(v.transform(sr.iloc[te])); nm += [k + ':' + w for w in v.get_feature_names_out()]
+                P.append(csr_matrix(S.iloc[tr].values)); Q.append(csr_matrix(S.iloc[te].values)); nm += list(S.columns)
+                m = clf(yy[tr], sd).fit(hstack(P).tocsr(), yy[tr]); Xte = hstack(Q).tocsr()
+                for a_, b_ in zip(nm, np.abs(shap.TreeExplainer(m).shap_values(Xte)).mean(0)): acc[a_] = acc.get(a_, 0) + b_ / 5
+            sv = pd.Series(acc); gr = sv.groupby(fn).sum(); gr = gr / gr.sum(); rows.append(gr.rename(sd))
+            print(f'  {name} seed {sd}: ' + ', '.join(f'{k} {v:.3f}' for k, v in gr.sort_values(ascending=False).items()), flush=True)
+        tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+        out.to_csv(f'out/{name}_shap_groups_seeds.csv'); print(name, 'SHAP groups over 5 seeds'); print(out.to_string(), flush=True)
+        print(f'  largest group per seed: {[tb[c].idxmax() for c in tb.columns]}', flush=True)
+
+def _model(kind, y, seed):
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.ensemble import RandomForestClassifier
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import MaxAbsScaler
+    if kind == 'logreg': return make_pipeline(MaxAbsScaler(), LogisticRegression(C=1.0, class_weight='balanced', max_iter=3000))
+    return RandomForestClassifier(n_estimators=300, class_weight='balanced_subsample', min_samples_leaf=1, n_jobs=2, random_state=seed)
+
+def _oof_m(kind, y, g, S, T, seed):
+    o = np.zeros(len(y))
+    for tr, te in StratifiedGroupKFold(5, shuffle=True, random_state=seed).split(y, y, g):
+        Xtr, Xte = design(S, T, tr, te, 'count'); o[te] = _model(kind, y[tr], seed).fit(Xtr, y[tr]).predict_proba(Xte)[:, 1]
+    return o
+
+def _protocols_m(kind, y, g, S, T, post=None):
+    n = len(y); rows = []
+    modes = [('A bootstrap then random split', 'A'), ('B random split', 'B'), ('C split then bootstrap train', 'C'), ('D group split', 'D')]
+    if post is not None: modes.append(('E chronological 80/20', 'E'))
+    for name, mode in modes:
+        res = []
+        for s in (SEEDS if mode != 'E' else [0]):
+            rng = np.random.default_rng(s); ix = np.arange(n)
+            if mode == 'A':
+                bs = rng.choice(n, n); tr_, te_ = train_test_split(np.arange(n), test_size=.2, random_state=s, stratify=y[bs]); tr, te = bs[tr_], bs[te_]
+            elif mode == 'B': tr, te = train_test_split(ix, test_size=.2, random_state=s, stratify=y)
+            elif mode == 'C':
+                tr, te = train_test_split(ix, test_size=.2, random_state=s, stratify=y); tr = rng.choice(tr, len(tr))
+            elif mode == 'D': tr, te = next(StratifiedGroupKFold(5, shuffle=True, random_state=s).split(ix, y, g))
+            else:
+                o = np.argsort(post.values, kind='stable'); k = int(.8 * n); tr, te = o[:k], o[k:]
+            Xtr, Xte = design(S, T, tr, te, 'count')
+            p = _model(kind, y[tr], s).fit(Xtr, y[tr]).predict_proba(Xte)[:, 1]
+            res.append((roc_auc_score(y[te], p), average_precision_score(y[te], p)))
+        r = np.array(res); rows.append((name, r[:, 0].mean(), r[:, 0].std(), r[:, 1].mean()))
+        print(f'    {name:32s} AUC {r[:,0].mean():.3f}+-{r[:,0].std():.3f} PR {r[:,1].mean():.3f}', flush=True)
+    return rows
+
+def second_models():
+    """Main classification comparisons repeated with two other model families (L2 logistic regression, random forest):
+    protocols A-D (E for FDA) and text versus structured features under grouped CV with paired group bootstrap."""
+    y, g, S0, T, post = _fda_inputs(); y2, g2, atc, F = _famhp_inputs()
+    prot, pair = [], []
+    for kind in ['logreg', 'rf']:
+        for ds, yy, gg, S, TT, po in [('FDA', y, g, S0, T, post), ('FAMHP', y2, g2, atc, F, None)]:
+            print(f'{kind}, {ds}: protocols', flush=True)
+            for r in _protocols_m(kind, yy, gg, S, TT, po): prot.append((kind, ds) + r)
+            print(f'{kind}, {ds}: grouped CV, struct vs struct+text (5 seeds)', flush=True)
+            os_ = {'struct': [_oof_m(kind, yy, gg, S, {}, s) for s in SEEDS], 'struct+text': [_oof_m(kind, yy, gg, S, TT, s) for s in SEEDS]}
+            avg = {k: np.mean(v, axis=0) for k, v in os_.items()}
+            a = {k: [roc_auc_score(yy, o) for o in v] for k, v in os_.items()}
+            pr = paired(yy, gg, avg, [('struct+text', 'struct')])
+            for k in a: print(f'    {k:12s} grouped AUC {np.mean(a[k]):.3f}+-{np.std(a[k]):.3f}', flush=True)
+            pair.append((kind, ds, np.mean(a['struct']), np.mean(a['struct+text']), pr.dAUC[0], pr.lo[0], pr.hi[0]))
+    pd.DataFrame(prot, columns=['model', 'dataset', 'protocol', 'AUC', 'AUC_sd', 'PR_AUC']).to_csv('out/second_models_protocols.csv', index=False)
+    pd.DataFrame(pair, columns=['model', 'dataset', 'AUC_struct', 'AUC_struct_text', 'dAUC', 'lo', 'hi']).to_csv('out/second_models_text_vs_struct.csv', index=False)
+
 if __name__ == '__main__':
-    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration, 'famhp_protocols': famhp_protocols, 'famhp_ties': famhp_ties}[sys.argv[1]]()
+    {'fda': fda, 'fda_extra': fda_extra, 'famhp': famhp, 'famhp_extra': famhp_extra, 'famhp_duration': famhp_duration, 'famhp_protocols': famhp_protocols, 'famhp_ties': famhp_ties,
+     'shap_seeds': shap_seeds, 'second_models': second_models}[sys.argv[1]]()

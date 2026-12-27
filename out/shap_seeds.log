@@ -1,0 +1,42 @@
+  fda seed 0: company 0.429, brand 0.164, category 0.154, struct 0.148, substance 0.104
+  fda seed 1: company 0.442, brand 0.164, struct 0.161, category 0.141, substance 0.092
+  fda seed 2: company 0.433, struct 0.171, brand 0.153, category 0.141, substance 0.102
+  fda seed 3: company 0.449, brand 0.163, struct 0.148, category 0.139, substance 0.100
+  fda seed 4: company 0.424, struct 0.173, brand 0.160, category 0.144, substance 0.099
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+fda SHAP groups over 5 seeds
+            mean     sd    min    max
+company    0.436  0.009  0.424  0.449
+brand      0.161  0.004  0.153  0.164
+struct     0.160  0.011  0.148  0.173
+category   0.144  0.005  0.139  0.154
+substance  0.100  0.004  0.092  0.104
+  largest group per seed: ['company', 'company', 'company', 'company', 'company']
+  famhp seed 0: name 0.439, company 0.234, atc struct 0.223, substance 0.080, atc name 0.024
+  famhp seed 1: name 0.435, company 0.231, atc struct 0.224, substance 0.082, atc name 0.028
+  famhp seed 2: name 0.426, company 0.236, atc struct 0.226, substance 0.087, atc name 0.025
+  famhp seed 3: name 0.432, company 0.233, atc struct 0.226, substance 0.081, atc name 0.028
+  famhp seed 4: name 0.428, company 0.245, atc struct 0.222, substance 0.081, atc name 0.024
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of std will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+/home/claude/repo_final/drug-shortage-evaluation-audit/audit.py:383: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  tb = pd.concat(rows, axis=1); out = pd.DataFrame({'mean': tb.mean(1), 'sd': tb.std(1, ddof=0), 'min': tb.min(1), 'max': tb.max(1)}).sort_values('mean', ascending=False).round(3)
+famhp SHAP groups over 5 seeds
+             mean     sd    min    max
+name        0.432  0.004  0.426  0.439
+company     0.236  0.005  0.231  0.245
+atc struct  0.224  0.002  0.222  0.226
+substance   0.082  0.003  0.080  0.087
+atc name    0.026  0.002  0.024  0.028
+  largest group per seed: ['name', 'name', 'name', 'name', 'name']

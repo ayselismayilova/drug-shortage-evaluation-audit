@@ -14,6 +14,8 @@ Python 3, package versions in `requirements.txt` (`shap` is also needed for `fda
     python3 audit.py famhp_duration   # FAMHP duration: replication of the published pipeline, protocols A-E
     python3 audit.py famhp_protocols  # FAMHP classification: protocols A-D (E is not defined, see below)
     python3 audit.py famhp_ties       # FAMHP duration: protocol E under different tie orders of identical start dates
+    python3 audit.py shap_seeds       # SHAP group shares over five seeds (FDA and FAMHP)
+    python3 audit.py second_models    # protocols A-E and text vs structured with logistic regression and random forest
     python3 make_figures.py           # figures/fig1.pdf and figures/fig2.pdf from the tables in out/
 
 Outputs go to `out/` (CSV tables and .log files). Every number in the paper comes from these outputs.

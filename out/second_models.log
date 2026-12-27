@@ -1,0 +1,38 @@
+logreg, FDA: protocols
+    A bootstrap then random split    AUC 0.844+-0.022 PR 0.717
+    B random split                   AUC 0.822+-0.039 PR 0.697
+    C split then bootstrap train     AUC 0.785+-0.047 PR 0.641
+    D group split                    AUC 0.723+-0.055 PR 0.590
+    E chronological 80/20            AUC 0.870+-0.000 PR 0.773
+logreg, FDA: grouped CV, struct vs struct+text (5 seeds)
+  struct+text - struct: AUC +0.003 [-0.050,+0.051] PR -0.029 [-0.101,+0.038]
+    struct       grouped AUC 0.726+-0.004
+    struct+text  grouped AUC 0.722+-0.007
+logreg, FAMHP: protocols
+    A bootstrap then random split    AUC 0.856+-0.013 PR 0.289
+    B random split                   AUC 0.782+-0.015 PR 0.227
+    C split then bootstrap train     AUC 0.755+-0.021 PR 0.207
+    D group split                    AUC 0.748+-0.028 PR 0.163
+logreg, FAMHP: grouped CV, struct vs struct+text (5 seeds)
+  struct+text - struct: AUC +0.169 [+0.132,+0.209] PR +0.066 [+0.048,+0.087]
+    struct       grouped AUC 0.552+-0.018
+    struct+text  grouped AUC 0.715+-0.003
+rf, FDA: protocols
+    A bootstrap then random split    AUC 0.895+-0.019 PR 0.797
+    B random split                   AUC 0.863+-0.027 PR 0.737
+    C split then bootstrap train     AUC 0.816+-0.028 PR 0.677
+    D group split                    AUC 0.729+-0.042 PR 0.592
+    E chronological 80/20            AUC 0.834+-0.000 PR 0.616
+rf, FDA: grouped CV, struct vs struct+text (5 seeds)
+  struct+text - struct: AUC +0.030 [-0.024,+0.081] PR +0.005 [-0.052,+0.057]
+    struct       grouped AUC 0.689+-0.011
+    struct+text  grouped AUC 0.715+-0.008
+rf, FAMHP: protocols
+    A bootstrap then random split    AUC 0.932+-0.009 PR 0.741
+    B random split                   AUC 0.817+-0.018 PR 0.389
+    C split then bootstrap train     AUC 0.792+-0.020 PR 0.319
+    D group split                    AUC 0.755+-0.021 PR 0.219
+rf, FAMHP: grouped CV, struct vs struct+text (5 seeds)
+  struct+text - struct: AUC +0.191 [+0.155,+0.228] PR +0.110 [+0.080,+0.142]
+    struct       grouped AUC 0.553+-0.017
+    struct+text  grouped AUC 0.736+-0.006
